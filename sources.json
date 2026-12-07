@@ -21,16 +21,6 @@
     ]
   },
   {
-    "institution": "Università Europea di Roma",
-    "areas": [
-      "Economia"
-    ],
-    "urls": [
-      "https://www.uer.it/economia/indirizzo/management/",
-      "https://www.uer.it/laurea/open-day/"
-    ]
-  },
-  {
     "institution": "Tor Vergata",
     "areas": [
       "Economia"
@@ -45,13 +35,11 @@
     "areas": [
       "Economia",
       "Design",
-      "Architettura",
       "Gioiello"
     ],
     "urls": [
       "https://www.uniroma1.it/it/appuntamenti/orientamento",
-      "https://orientamento.uniroma1.it/",
-      "https://www.architettura.uniroma1.it/"
+      "https://orientamento.uniroma1.it/"
     ]
   },
   {
