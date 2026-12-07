@@ -1,14 +1,14 @@
 {
-  "checked_at_utc": "2026-12-07T12:34:54+00:00",
-  "run_url": "https://github.com/fbegpt-dot/universitadri-events/actions/runs/47821441506",
-  "status": "success",
+  "checked_at_utc": "2026-12-07T19:10:09+00:00",
+  "run_url": "https://github.com/fbegpt-dot/universitadri-events/actions/runs/47899074608",
+  "status": "failed",
   "steps": {
     "scrape": "success",
     "build": "success",
     "data_commit": "success",
-    "pages_deploy": "success"
+    "pages_deploy": "failure"
   },
-  "source_checked_at": "2026-12-07T12:34:45",
+  "source_checked_at": "2026-12-07T19:10:04",
   "published_data_updated_at": "07/12/2026",
   "future_events_count": 10,
   "new_events_count": 0,
