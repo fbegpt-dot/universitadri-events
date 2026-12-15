@@ -1,18 +1,29 @@
 {
-  "checked_at_utc": "2026-12-07T19:10:09+00:00",
-  "run_url": "https://github.com/fbegpt-dot/universitadri-events/actions/runs/47899074608",
-  "status": "failed",
+  "checked_at_utc": "2026-12-15T01:30:37+00:00",
+  "run_url": "https://github.com/fbegpt-dot/universitadri-events/actions/runs/49438736600",
+  "status": "success",
   "steps": {
     "scrape": "success",
     "build": "success",
     "data_commit": "success",
-    "pages_deploy": "failure"
+    "pages_deploy": "success"
   },
-  "source_checked_at": "2026-12-07T19:10:04",
-  "published_data_updated_at": "07/12/2026",
-  "future_events_count": 10,
-  "new_events_count": 0,
-  "new_events": [],
+  "source_checked_at": "2026-12-15T01:30:23",
+  "published_data_updated_at": "15/12/2026",
+  "future_events_count": 11,
+  "new_events_count": 1,
+  "new_events": [
+    {
+      "institution": "Roma Tre",
+      "kind": "open_day",
+      "date": "2027-03-23",
+      "title": "OSTIA OPEN DAY 23 MARZO 2027",
+      "details": "Roma · verifica dettagli sulla fonte ufficiale",
+      "url": "https://orientamento.uniroma3.it/",
+      "verified": false,
+      "source": "monitor"
+    }
+  ],
   "comparison_available": true,
   "source_errors_count": 0,
   "source_errors": [],
@@ -23,6 +34,7 @@
     "università cattolica roma|test|2027-01-28|prime sessioni della prova di ammissione|https://www.unicatt.it/corsi/triennale/economia-e-gestione-d-azienda-roma.html?anchor=iscrizione",
     "luiss|scadenza|2027-02-10|scadenza candidatura — i sessione test luiss|https://www.luiss.it/it/orientamento-e-ammissioni/procedure-di-ammissione/ammissione-lauree-triennali-e-ciclo-unico-giurisprudenza/studenti-ue-schengen/ammissione-con-test-ai-corsi-di-laurea-triennale-e-ciclo-unico-studenti-ue",
     "luiss|test|2027-02-22|test luiss — i sessione|https://www.luiss.it/it/orientamento-e-ammissioni/procedure-di-ammissione/ammissione-lauree-triennali-e-ciclo-unico-giurisprudenza/studenti-ue-schengen/ammissione-con-test-ai-corsi-di-laurea-triennale-e-ciclo-unico-studenti-ue",
+    "roma tre|open_day|2027-03-23|ostia open day 23 marzo 2027|https://orientamento.uniroma3.it/",
     "luiss|scadenza|2027-03-24|scadenza ammissione diretta con certificazioni|https://www.luiss.it/it/orientamento-e-ammissioni/procedure-di-ammissione/ammissione-lauree-triennali-e-ciclo-unico-giurisprudenza/studenti-ue-schengen/ammissione-diretta-con-certificazioni-ai-corsi-di-laurea-triennale-e-ciclo-unico-studenti-ueschengen",
     "luiss|immatricolazione|2027-05-04|termine prenotazione immatricolazione per ammessi|https://www.luiss.it/it/orientamento-e-ammissioni/procedure-di-ammissione/ammissione-lauree-triennali-e-ciclo-unico-giurisprudenza/studenti-ue-schengen/ammissione-con-test-ai-corsi-di-laurea-triennale-e-ciclo-unico-studenti-ue",
     "luiss|scadenza|2027-05-10|scadenza candidatura — ii sessione test luiss|https://www.luiss.it/it/orientamento-e-ammissioni/procedure-di-ammissione/ammissione-lauree-triennali-e-ciclo-unico-giurisprudenza/studenti-ue-schengen/ammissione-con-test-ai-corsi-di-laurea-triennale-e-ciclo-unico-studenti-ue",
