@@ -1,5 +1,5 @@
 {
-  "last_updated": "07/12/2026",
+  "last_updated": "15/12/2026",
   "sources_checked": 11,
   "events": [
     {
@@ -23,6 +23,17 @@
       "details": "Roma · orientamento per studenti delle scuole superiori",
       "url": "https://www.luiss.it/it/orientamento-e-ammissioni/orientamento/orientamento-studenti-scuole-superiori/giornate-di-orientamento-luiss",
       "verified": true
+    },
+    {
+      "institution": "Roma Tre",
+      "title": "OSTIA OPEN DAY 23 MARZO 2027",
+      "date": "2027-03-23",
+      "areas": [
+        "Economia",
+        "Architettura"
+      ],
+      "details": "Roma · verifica dettagli sulla fonte ufficiale",
+      "url": "https://orientamento.uniroma3.it/"
     }
   ]
 }

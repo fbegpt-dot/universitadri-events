@@ -1,5 +1,5 @@
 {
-  "last_updated": "07/12/2026",
+  "last_updated": "15/12/2026",
   "scope": "Economia e Management — Roma",
   "items": [
     {
@@ -64,6 +64,16 @@
       "url": "https://www.luiss.it/it/orientamento-e-ammissioni/procedure-di-ammissione/ammissione-lauree-triennali-e-ciclo-unico-giurisprudenza/studenti-ue-schengen/ammissione-con-test-ai-corsi-di-laurea-triennale-e-ciclo-unico-studenti-ue",
       "verified": true,
       "source": "verified"
+    },
+    {
+      "institution": "Roma Tre",
+      "kind": "open_day",
+      "date": "2027-03-23",
+      "title": "OSTIA OPEN DAY 23 MARZO 2027",
+      "details": "Roma · verifica dettagli sulla fonte ufficiale",
+      "url": "https://orientamento.uniroma3.it/",
+      "verified": false,
+      "source": "monitor"
     },
     {
       "institution": "LUISS",
